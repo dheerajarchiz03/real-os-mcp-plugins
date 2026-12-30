@@ -1,0 +1,13 @@
+{
+  "name": "real-os-marketplace",
+  "owner": {
+    "name": "Real-OS"
+  },
+  "plugins": [
+    {
+      "name": "real-os",
+      "description": "Autonomous Real Estate Operating System MCP server and workflow skills.",
+      "source": "./"
+    }
+  ]
+}
