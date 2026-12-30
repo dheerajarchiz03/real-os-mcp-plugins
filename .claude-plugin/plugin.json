@@ -6,6 +6,7 @@
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "homepage": "https://realosapi.aithatworkforus.com",
+  "privacyPolicyUrl": "https://realosapi.aithatworkforus.com/privacy",
   "author": {
     "name": "Real-OS",
     "url": "https://realosapi.aithatworkforus.com"
