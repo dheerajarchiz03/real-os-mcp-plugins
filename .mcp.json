@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "realos": {
+      "type": "http",
+      "url": "https://realosapi.aithatworkforus.com/mcp",
+      "oauth_resource": "https://realosapi.aithatworkforus.com/mcp"
+    }
+  }
+}

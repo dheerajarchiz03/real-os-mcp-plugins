@@ -1,0 +1,44 @@
+{
+  "name": "real-os",
+  "version": "2.0.0",
+  "description": "Autonomous Real Estate Operating System MCP server and workflow skills for managing properties, lead discovery staging, market research, digital showcases, PDF brochures, ads, calling campaigns, sales pipelines, broker alliances, and account integrations.",
+  "author": {
+    "name": "Real-OS",
+    "url": "https://realosapi.aithatworkforus.com"
+  },
+  "homepage": "https://realosapi.aithatworkforus.com",
+  "license": "Proprietary",
+  "keywords": [
+    "real-estate",
+    "crm",
+    "outreach",
+    "voice-calling",
+    "pipeline",
+    "marketing"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Real-OS",
+    "shortDescription": "Real Estate OS & Outreach",
+    "longDescription": "Autonomous Real Estate Operating System MCP server and workflow skills for managing properties, lead discovery staging, market research, digital showcases, PDF brochures, ads, calling campaigns, sales pipelines, broker alliances, and account integrations.",
+    "developerName": "Real-OS",
+    "category": "Business",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://realosapi.aithatworkforus.com",
+    "defaultPrompt": [
+      "Show my Real-OS account profile and connected channels",
+      "List my properties and sales pipeline stages",
+      "Run market research for my active property"
+    ],
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo.png",
+    "screenshots": [],
+    "brandColor": "#7c3aed"
+  }
+}

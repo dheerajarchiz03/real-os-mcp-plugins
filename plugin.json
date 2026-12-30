@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "real-os",
+  "version": "2.0.0",
+  "description": "Autonomous Real Estate Operating System MCP server and workflow skills.",
+  "author": {
+    "name": "Real-OS",
+    "url": "https://realosapi.aithatworkforus.com"
+  },
+  "homepage": "https://realosapi.aithatworkforus.com",
+  "license": "Proprietary",
+  "keywords": [
+    "real-estate",
+    "crm",
+    "outreach",
+    "pipeline",
+    "marketing"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Real-OS",
+        "shortDescription": "Real Estate OS & Outreach",
+        "longDescription": "Autonomous Real Estate Operating System MCP server and workflow skills for managing properties, lead discovery staging, market research, digital showcases, PDF brochures, ads, calling campaigns, sales pipelines, broker alliances, and account integrations.",
+        "developerName": "Real-OS",
+        "category": "Business",
+        "capabilities": [
+          "Interactive",
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://realosapi.aithatworkforus.com",
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo.png",
+        "brandColor": "#7c3aed"
+      }
+    }
+  }
+}

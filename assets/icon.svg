@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="realosBg" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="55%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#4338ca" />
+    </linearGradient>
+    <radialGradient id="realosGlow" cx="25%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <mask id="towerCutouts">
+      <rect x="0" y="0" width="256" height="256" fill="#ffffff" />
+      <!-- Window cutouts inside center tower -->
+      <rect x="110" y="84" width="14" height="14" rx="3" fill="#000000" />
+      <rect x="132" y="84" width="14" height="14" rx="3" fill="#000000" />
+      <rect x="110" y="110" width="14" height="14" rx="3" fill="#000000" />
+      <rect x="132" y="110" width="14" height="14" rx="3" fill="#000000" />
+      <rect x="110" y="136" width="14" height="14" rx="3" fill="#000000" />
+      <rect x="132" y="136" width="14" height="14" rx="3" fill="#000000" />
+      <rect x="118" y="168" width="20" height="30" rx="3" fill="#000000" />
+      <!-- Side wing window cutouts -->
+      <rect x="57" y="136" width="14" height="14" rx="3" fill="#000000" />
+      <rect x="57" y="162" width="14" height="14" rx="3" fill="#000000" />
+      <rect x="185" y="122" width="14" height="14" rx="3" fill="#000000" />
+      <rect x="185" y="148" width="14" height="14" rx="3" fill="#000000" />
+    </mask>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="url(#realosBg)" />
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="url(#realosGlow)" />
+  <rect x="6" y="6" width="244" height="244" rx="54" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="4" />
+
+  <g mask="url(#towerCutouts)" fill="#ffffff">
+    <!-- Left wing -->
+    <path d="M44 124 C44 117 50 112 57 112 L88 112 L88 198 L54 198 C48 198 44 194 44 188 Z" />
+    <!-- Central skyscraper -->
+    <path d="M90 66 C90 57 97 50 106 50 L150 50 C159 50 166 57 166 66 L166 198 L90 198 Z" />
+    <!-- Right wing -->
+    <path d="M168 98 L199 98 C206 98 212 103 212 110 L212 188 C212 194 208 198 202 198 L168 198 Z" />
+    <!-- Ground baseline bar -->
+    <rect x="36" y="192" width="184" height="12" rx="6" />
+  </g>
+
+  <!-- Crisp AI 4-point sparkle accent -->
+  <path d="M196 34 C198 47 203 52 216 54 C203 56 198 61 196 74 C194 61 189 56 176 54 C189 52 194 47 196 34 Z" fill="#fde68a" />
+</svg>
